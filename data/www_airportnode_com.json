@@ -1,22 +1,22 @@
 {
   "url": "https://www.airportnode.com/",
   "siteName": "www.airportnode.com",
-  "scrapedAt": "2026-12-24T21:22:04.988Z",
+  "scrapedAt": "2026-12-25T11:41:24.059Z",
   "articles": [
     {
       "url": "https://www.airportnode.com/w/178.html",
-      "title": "12月24日更新，2026年最新免费节点",
-      "scrapedAt": "2026-12-24T21:22:04.988Z",
+      "title": "12月25日更新，2026年最新免费节点",
+      "scrapedAt": "2026-12-25T11:41:24.059Z",
       "subscriptionCount": 2,
       "subscriptions": [
         {
           "type": "Clash",
-          "url": "https://www.airportnode.com/stair/20261224-clash.yaml",
+          "url": "https://www.airportnode.com/stair/20261225-clash.yaml",
           "description": "Clash订阅链接"
         },
         {
           "type": "V2ray",
-          "url": "https://www.airportnode.com/stair/20261224-v2ray.txt",
+          "url": "https://www.airportnode.com/stair/20261225-v2ray.txt",
           "description": "V2ray订阅链接"
         }
       ]
